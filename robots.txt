@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Блокируем служебные папки
+Disallow: /_next/
+Disallow: /api/
+
+# Указываем карту сайта (замените на ваш домен)
+Sitemap: https://your-domain.ru/sitemap.xml
